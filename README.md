@@ -14,15 +14,12 @@ I am a forward-thinking **Software Engineer** specializing in modern full-stack 
       <br>🏆 <b>Full-Stack</b>
     </td>
     <td align="center" width="96">
-      <img src="https://skillicons.dev" width="48" height="48" alt="Languages/DB" />
       <br>🗄️ <b>Languages & DB</b>
     </td>
     <td align="center" width="96">
-      <img src="https://skillicons.dev" width="48" height="48" alt="DevOps" />
       <br>☁️ <b>Cloud & DevOps</b>
     </td>
     <td align="center" width="96">
-      <img src="https://githubusercontent.com" width="48" height="48" alt="Claude Code" />
       <br>🤖 <b>AI/Agentic Workflows</b>
     </td>
   </tr>
