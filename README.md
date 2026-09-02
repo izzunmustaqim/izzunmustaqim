@@ -58,7 +58,7 @@ I actively use **Claude Code** directly within my local terminal and integrated 
 
 ### 📫 Connect With Me
 
-*   💼 **LinkedIn:** [://linkedin.com](https://linkedin.com)
+*   💼 **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/izzunmustaqim/)
 *   🌐 **Portfolio:** [yourwebsite.com](https://google.com)
 *   📧 **Email:** [izzunmustaqim@gmail.com](mailto:izzunmustaqim@gmail.com)
 *   🤖 **Claude Code Config:** Drop an issue if you're curious about how I orchestrate my local `.github/workflows/claude.yml` automation!
