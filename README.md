@@ -54,7 +54,7 @@ I treat Claude Code as a deeply integrated engineering partner, utilizing its lo
 
 ### 📫 Connect With Me
 
-*   💼 **LinkedIn:** [://linkedin.com/in/izzunmustaqim/](https://www.linkedin.com/in/izzunmustaqim/)
+*   💼 **LinkedIn:** [:linkedin.com/in/izzunmustaqim/](https://www.linkedin.com/in/izzunmustaqim/)
 *   🌐 **Portfolio:** [yourwebsite.com](https://google.com)
 *   📧 **Email:** [izzunmustaqim@gmail.com](mailto:izzunmustaqim@gmail.com)
 *   🤖 **Claude Code Config:** Drop an issue if you're curious about how I orchestrate my local `.github/workflows/claude.yml` automation!
