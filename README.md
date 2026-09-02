@@ -38,12 +38,12 @@ I am a forward-thinking **Software Engineer** specializing in modern full-stack 
 
 ### 🤖 How I Leverage Claude Code
 
-I actively use **Claude Code** directly within my local terminal and integrated IDE environment to speed up code discovery, refactoring, and documentation cycles. 
+I treat Claude Code as a deeply integrated engineering partner, utilizing its local agentic power to build software reliably at scale.
 
-*   ⚡ **Accelerated Prototyping:** Utilizing Claude Code's agentic search, file-editing, and tool-execution capabilities to spin up microservices and scaffold clean boilerplate instantly.
-*   🔍 **Deep Workspace Context:** Passing exact repo architecture realities (`package.json`, structural layouts) to Claude to refactor complex business logic without hallucinations.
-*   📊 **Autonomous Testing & Review:** Offloading repetitive test coverage generation (Jest, PyTest) and using custom `CLAUDE.md` context files to perfectly match internal architecture guidelines.
-*   📜 **Automated Documentation:** Keeping system architectures transparent by letting Claude audit codebases and instantly output comprehensive READMEs.
+*   ⚡ **Auto Mode Execution:** Relying on Claude Code's native permission safeguards to execute complex terminal commands, file manipulations, and multi-file code editing smoothly without prompt interruptions.
+*   🔄 **Automated Routines:** Building scheduled or event-based coding tasks inside my workspace using Claude's native **Routines** framework.
+*   👥 **Parallel Subagents:** Delegating dense features to dozens of parallel subagents to search, validate, and check edge cases across the codebase before submitting PRs.
+*   📜 **CLAUDE.md System Memory:** Maintaining codebase instructions, build flags, and style guides in a dedicated `CLAUDE.md` to ensure predictable model compliance across sessions.
 
 ---
 
@@ -58,7 +58,7 @@ I actively use **Claude Code** directly within my local terminal and integrated 
 
 ### 📫 Connect With Me
 
-*   💼 **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/izzunmustaqim/)
+*   💼 **LinkedIn:** [://linkedin.com/in/izzunmustaqim/](https://www.linkedin.com/in/izzunmustaqim/)
 *   🌐 **Portfolio:** [yourwebsite.com](https://google.com)
 *   📧 **Email:** [izzunmustaqim@gmail.com](mailto:izzunmustaqim@gmail.com)
 *   🤖 **Claude Code Config:** Drop an issue if you're curious about how I orchestrate my local `.github/workflows/claude.yml` automation!
