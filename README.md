@@ -11,7 +11,6 @@ I am a forward-thinking **Software Engineer** specializing in modern full-stack 
 <table>
   <tr>
     <td align="center" width="96">
-      <img src="https://skillicons.dev" width="48" height="48" alt="Frontend/Backend" />
       <br>🏆 <b>Full-Stack</b>
     </td>
     <td align="center" width="96">
