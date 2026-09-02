@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Izzun Mustaqim
+# Hi, I'm Izzun Mustaqim
 
 ### 🚀 Software Engineer | AI-Assisted Development Specialist
 
