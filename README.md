@@ -1,4 +1,4 @@
-# 👋 Hi, I'm [Your Name]
+# 👋 Hi, I'm Izzun Mustaqim
 
 ### 🚀 Software Engineer | AI-Assisted Development Specialist
 
@@ -60,7 +60,7 @@ I actively use **Claude Code** directly within my local terminal and integrated 
 
 *   💼 **LinkedIn:** [://linkedin.com](https://linkedin.com)
 *   🌐 **Portfolio:** [yourwebsite.com](https://google.com)
-*   📧 **Email:** [your.email@example.com](mailto:your.email@example.com)
+*   📧 **Email:** [izzunmustaqim@gmail.com](mailto:izzunmustaqim@gmail.com)
 *   🤖 **Claude Code Config:** Drop an issue if you're curious about how I orchestrate my local `.github/workflows/claude.yml` automation!
 
 ---
